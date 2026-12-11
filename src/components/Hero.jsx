@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Container from "./ui/Container";
 import StatRow from "./ui/StatRow";
@@ -16,56 +16,87 @@ const quickLinks = [
   { title: "Safety & OHSEQ", link: "/safety" },
 ];
 
-const Hero = () => (
-  <section className={styles.hero} aria-label="Introduction">
-    <Container className={styles.inner}>
-      <div className={styles.textCol}>
-        <p className={styles.kicker}>Est. 2012 · Tanzania</p>
-        <h1 className={styles.title}>
-          Integrated mining, drilling &amp; construction services.
-        </h1>
-        <p className={styles.description}>
-          Amazon Mineworks covers the full construction spectrum across three
-          operating divisions — Building Construction, Civil Engineering, and
-          Roads &amp; Earthworks — delivered to international mining-house
-          standards.
-        </p>
-        <div className={styles.actions}>
-          <Link to="/services" className={styles.primaryAction}>
-            <span>Our Services</span>
-            <i className="bi bi-arrow-right" aria-hidden="true"></i>
-          </Link>
-          <Link to="/contact-us" className={styles.secondaryAction}>
-            Contact Us
-          </Link>
-        </div>
+const Hero = () => {
+  const videoRef = useRef(null);
 
-        <StatRow stats={heroStats} className={styles.stats} />
-      </div>
+  // Respect users who ask the OS for reduced motion: keep the poster frame only.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video || !window.matchMedia) return;
+    const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const apply = () => {
+      if (query.matches) {
+        video.pause();
+      } else {
+        video.play().catch(() => {});
+      }
+    };
+    apply();
+    query.addEventListener?.("change", apply);
+    return () => query.removeEventListener?.("change", apply);
+  }, []);
 
-      <div className={styles.imageCol}>
-        <div className={styles.imageFrame}>
-          <img
-            loading="eager"
-            src="./images/carousel1.jpeg"
-            alt="Amazon Mineworks heavy equipment on an active mine site"
-            className={styles.image}
+  return (
+    <section className={styles.hero} aria-label="Introduction">
+      <div className={styles.media} aria-hidden="true">
+        <video
+          ref={videoRef}
+          className={styles.video}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/videos/hero-poster.jpg"
+        >
+          <source
+            src="/videos/hero-mobile.mp4"
+            type="video/mp4"
+            media="(max-width: 640px) and (orientation: portrait)"
           />
+          <source src="/videos/hero.mp4" type="video/mp4" />
+        </video>
+        <div className={styles.overlay} />
+      </div>
+
+      <Container className={styles.inner}>
+        <div className={styles.textCol}>
+          <p className={styles.kicker}>Est. 2012 · Tanzania</p>
+          <h1 className={styles.title}>
+            Integrated mining, drilling &amp; construction services.
+          </h1>
+          <p className={styles.description}>
+            Amazon Mineworks covers the full construction spectrum across three
+            operating divisions — Building Construction, Civil Engineering, and
+            Roads &amp; Earthworks — delivered to international mining-house
+            standards.
+          </p>
+          <div className={styles.actions}>
+            <Link to="/services" className={styles.primaryAction}>
+              <span>Our Services</span>
+              <i className="bi bi-arrow-right" aria-hidden="true"></i>
+            </Link>
+            <Link to="/contact-us" className={styles.secondaryAction}>
+              Contact Us
+            </Link>
+          </div>
+
+          <ul className={styles.quickLinks}>
+            {quickLinks.map((item) => (
+              <li key={item.title}>
+                <Link to={item.link}>
+                  <span>{item.title}</span>
+                  <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
-        <ul className={styles.quickLinks}>
-          {quickLinks.map((item) => (
-            <li key={item.title}>
-              <Link to={item.link}>
-                <span>{item.title}</span>
-                <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </Container>
-  </section>
-);
+        <StatRow stats={heroStats} light className={styles.stats} />
+      </Container>
+    </section>
+  );
+};
 
 export default Hero;

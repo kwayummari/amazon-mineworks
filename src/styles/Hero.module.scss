@@ -1,13 +1,48 @@
 .hero {
-  background: var(--color-bg);
-  padding-block: clamp(3.5rem, 2.5rem + 4vw, 7rem);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(560px, calc(100svh - 110px), 920px);
+  padding-block: clamp(4rem, 3rem + 4vw, 6.5rem) clamp(2.5rem, 2rem + 2vw, 4rem);
+  background: var(--color-ink-900);
+  color: var(--color-white);
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Navy wash so white text stays readable over any frame of the footage */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0, 1, 46, 0.86) 0%, rgba(0, 1, 46, 0.62) 42%, rgba(0, 1, 46, 0.18) 75%, rgba(0, 1, 46, 0.1) 100%),
+    linear-gradient(0deg, rgba(0, 1, 46, 0.75) 0%, rgba(0, 1, 46, 0) 45%);
 }
 
 .inner {
-  display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  gap: clamp(var(--space-8), 5vw, var(--space-11));
-  align-items: center;
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(var(--space-7), 3vw, var(--space-8));
+}
+
+.textCol {
+  max-width: 760px;
 }
 
 .kicker {
@@ -19,7 +54,7 @@
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-white);
   margin: 0 0 var(--space-5);
 
   &::before {
@@ -32,9 +67,10 @@
 }
 
 .title {
-  color: var(--color-ink);
+  color: var(--color-white);
+  text-shadow: 0 2px 24px rgba(0, 1, 46, 0.35);
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 1.8rem + 2.8vw, 4.25rem);
+  font-size: clamp(2.5rem, 1.6rem + 2.6vw, 4rem);
   font-weight: 700;
   line-height: 1.04;
   text-transform: none;
@@ -43,7 +79,7 @@
 }
 
 .description {
-  color: var(--color-slate);
+  color: rgba(255, 255, 255, 0.86);
   font-size: var(--text-body-lg);
   line-height: 1.7;
   max-width: 52ch;
@@ -55,7 +91,7 @@
   align-items: center;
   gap: var(--space-6);
   flex-wrap: wrap;
-  margin-bottom: var(--space-9);
+  margin-bottom: var(--space-7);
 }
 
 .primaryAction {
@@ -92,7 +128,7 @@
 }
 
 .secondaryAction {
-  color: var(--color-ink);
+  color: var(--color-white);
   text-decoration: none;
   font-family: var(--font-body);
   font-size: var(--text-small);
@@ -100,43 +136,18 @@
   letter-spacing: 0.05em;
   text-transform: uppercase;
   padding-bottom: 3px;
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
   transition: border-color var(--duration-base) var(--ease-out), color var(--duration-base) var(--ease-out);
 
   &:hover {
-    border-color: var(--color-accent);
-    color: var(--color-accent);
+    border-color: var(--color-white);
+    color: var(--color-white);
   }
 }
 
 .stats {
   padding-top: var(--space-7);
-  border-top: 1px solid var(--color-border);
-}
-
-.imageCol {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-}
-
-.imageFrame {
-  position: relative;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-  aspect-ratio: 4 / 4.6;
-}
-
-.image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 900ms var(--ease-out);
-}
-
-.imageFrame:hover .image {
-  transform: scale(1.045);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .quickLinks {
@@ -152,10 +163,12 @@
     align-items: center;
     gap: 8px;
     padding: 10px 18px;
-    border: 1px solid var(--color-border);
+    border: 1px solid rgba(255, 255, 255, 0.35);
     border-radius: var(--radius-pill);
+    background: rgba(0, 1, 46, 0.25);
+    backdrop-filter: blur(6px);
     text-decoration: none;
-    color: var(--color-ink);
+    color: var(--color-white);
     font-family: var(--font-body);
     font-size: var(--text-small);
     font-weight: 500;
@@ -169,9 +182,9 @@
     }
 
     &:hover {
-      background: var(--color-ink);
-      border-color: var(--color-ink);
-      color: var(--color-white);
+      background: var(--color-white);
+      border-color: var(--color-white);
+      color: var(--color-ink);
     }
 
     &:hover i {
@@ -181,17 +194,23 @@
   }
 }
 
-@media (max-width: 991px) {
-  .inner {
-    grid-template-columns: 1fr;
+@media (max-width: 640px) {
+  .hero {
+    min-height: calc(100svh - 90px);
   }
 
-  .imageCol {
-    order: -1;
+  .overlay {
+    background:
+      linear-gradient(0deg, rgba(0, 1, 46, 0.9) 0%, rgba(0, 1, 46, 0.55) 55%, rgba(0, 1, 46, 0.3) 100%);
   }
+}
 
-  .imageFrame {
-    aspect-ratio: 16 / 10;
+@media (prefers-reduced-motion: reduce) {
+  .primaryAction,
+  .primaryAction i,
+  .quickLinks a,
+  .quickLinks a i {
+    transition: none;
   }
 }
 

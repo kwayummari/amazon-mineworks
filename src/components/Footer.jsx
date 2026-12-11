@@ -85,15 +85,15 @@ const Footer = () => (
         <ul className={styles.contactList}>
           <li>
             <i className="bi bi-telephone-fill" aria-hidden="true"></i>
-            <a href="tel:+255000000000">+255 000 000 000</a>
+            <a href="tel:+255743250045">+255 743 250 045</a>
           </li>
           <li>
             <i className="bi bi-envelope-fill" aria-hidden="true"></i>
-            <a href="mailto:info@amazonmineworks.co.tz">info@amazonmineworks.co.tz</a>
+            <a href="mailto:contact@amazonmineworks.com">contact@amazonmineworks.com</a>
           </li>
           <li>
             <i className="bi bi-geo-alt-fill" aria-hidden="true"></i>
-            <span>Dar es Salaam, Tanzania</span>
+            <span>Mwanza · Dar es Salaam · Dubai</span>
           </li>
         </ul>
       </div>

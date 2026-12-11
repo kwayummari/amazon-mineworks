@@ -6,7 +6,24 @@ import FAQ from "../components/FAQ";
 import styles from "../styles/ContactUs.module.scss";
 
 const offices = [
-  { name: "Tanzania Office", address: "Dar es Salaam, Tanzania", phone: "+255 22 123 4567", email: "tanzania@amazonmineworks.com" },
+  {
+    name: "Head Office — Mwanza",
+    address: [
+      "Amazon Mineworks Limited",
+      "Plot 458, Block “A” Mtakuja Street",
+      "Nane Nane Festival Grounds",
+      "P.O. Box 2343, Ilemela, Mwanza",
+      "Tanzania",
+    ],
+  },
+  {
+    name: "Dar es Salaam Office",
+    address: ["Dar Village, Rose Garden Road", "Mikocheni, Dar es Salaam", "Tanzania"],
+  },
+  {
+    name: "Dubai Office",
+    address: ["6th Floor, Meydan Grandstand", "Meydan Road, Nad Al Sheba", "Dubai, U.A.E."],
+  },
 ];
 
 const hours = [
@@ -91,17 +108,17 @@ const ContactUs = () => {
 
             <div className={styles.info}>
               <div className={styles.methods}>
-                <a href="mailto:info@amazonmineworks.com">
+                <a href="mailto:contact@amazonmineworks.com">
                   <span className={styles.methodIcon}><i className="bi bi-envelope" aria-hidden="true"></i></span>
-                  <div><strong>Email Us</strong><span>info@amazonmineworks.com</span></div>
+                  <div><strong>Email Us</strong><span>contact@amazonmineworks.com</span></div>
                 </a>
-                <a href="tel:+255221234567">
+                <a href="tel:+255743250045">
                   <span className={styles.methodIcon}><i className="bi bi-telephone" aria-hidden="true"></i></span>
-                  <div><strong>Call Us</strong><span>+255 22 123 4567</span></div>
+                  <div><strong>Call Us</strong><span>+255 743 250 045</span></div>
                 </a>
                 <span className={styles.methodStatic}>
                   <span className={styles.methodIcon}><i className="bi bi-geo-alt" aria-hidden="true"></i></span>
-                  <div><strong>Visit Us</strong><span>Dar es Salaam, Tanzania</span></div>
+                  <div><strong>Visit Us</strong><span>Mwanza · Dar es Salaam · Dubai</span></div>
                 </span>
               </div>
 
@@ -110,9 +127,11 @@ const ContactUs = () => {
                 {offices.map((office) => (
                   <div className={styles.office} key={office.name}>
                     <h4>{office.name}</h4>
-                    <p>{office.address}</p>
-                    <p>{office.phone}</p>
-                    <p>{office.email}</p>
+                    <address>
+                      {office.address.map((line) => (
+                        <p key={line}>{line}</p>
+                      ))}
+                    </address>
                   </div>
                 ))}
               </div>

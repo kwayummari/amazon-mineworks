@@ -68,17 +68,17 @@ const Nav = () => {
       <header className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}>
         <div className={styles.utilityBar}>
           <div className={styles.utilityLeft}>
-            <a href="tel:+255000000000" className={styles.utilityItem}>
+            <a href="tel:+255743250045" className={styles.utilityItem}>
               <i className="bi bi-telephone-fill" aria-hidden="true"></i>
-              +255 000 000 000
+              +255 743 250 045
             </a>
-            <a href="mailto:info@amazonmineworks.co.tz" className={styles.utilityItem}>
+            <a href="mailto:contact@amazonmineworks.com" className={styles.utilityItem}>
               <i className="bi bi-envelope-fill" aria-hidden="true"></i>
-              info@amazonmineworks.co.tz
+              contact@amazonmineworks.com
             </a>
             <span className={styles.utilityItem}>
               <i className="bi bi-geo-alt-fill" aria-hidden="true"></i>
-              Tanzania
+              Mwanza · Dar es Salaam · Dubai
             </span>
           </div>
           <div className={styles.utilityRight}>

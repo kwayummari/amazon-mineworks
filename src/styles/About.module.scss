@@ -133,11 +133,10 @@
   max-width: 130px;
   max-height: 46px;
   object-fit: contain;
-  filter: grayscale(100%) opacity(0.55);
-  transition: filter var(--duration-base) var(--ease-out);
+  transition: transform var(--duration-base) var(--ease-out);
 
   &:hover {
-    filter: grayscale(0%) opacity(1);
+    transform: scale(1.05);
   }
 }
 

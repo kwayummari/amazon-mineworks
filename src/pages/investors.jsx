@@ -194,13 +194,13 @@ const Investors = () => {
             <h2>Have a question for our investor relations team?</h2>
           </div>
           <div className={styles.contactMethods}>
-            <a href="mailto:investors@amazonmineworks.com">
+            <a href="mailto:contact@amazonmineworks.com">
               <i className="bi bi-envelope" aria-hidden="true"></i>
-              investors@amazonmineworks.com
+              contact@amazonmineworks.com
             </a>
-            <a href="tel:+255221234567">
+            <a href="tel:+255743250045">
               <i className="bi bi-telephone" aria-hidden="true"></i>
-              +255 22 123 4567
+              +255 743 250 045
             </a>
           </div>
         </Container>
