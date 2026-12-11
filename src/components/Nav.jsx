@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { navItems } from "../data/NavigationData";
+import { socialLinks } from "../data/SocialLinks";
 import styles from "../styles/Nav.module.scss";
 
 const Nav = () => {
@@ -95,9 +96,17 @@ const Nav = () => {
           </div>
           <div className={styles.utilityRight}>
             <div className={styles.utilitySocials}>
-              <button type="button" aria-label="Facebook"><i className="bi bi-facebook" aria-hidden="true"></i></button>
-              <button type="button" aria-label="LinkedIn"><i className="bi bi-linkedin" aria-hidden="true"></i></button>
-              <button type="button" aria-label="Twitter"><i className="bi bi-twitter" aria-hidden="true"></i></button>
+              {socialLinks.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Amazon Mineworks on ${social.label}`}
+                >
+                  <i className={`bi ${social.icon}`} aria-hidden="true"></i>
+                </a>
+              ))}
             </div>
             <Link to="/contact-us" className={styles.utilityCta}>
               Request a Quote

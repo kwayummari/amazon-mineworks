@@ -22,7 +22,7 @@
   }
 
   .utilityItem,
-  .utilitySocials button {
+  .utilitySocials a {
     color: rgba(255, 255, 255, 0.82);
 
     &:hover {
@@ -116,13 +116,11 @@
   align-items: center;
   gap: var(--space-3);
 
-  button {
-    background: transparent;
-    border: none;
-    padding: 0;
+  a {
+    display: inline-flex;
     color: var(--color-slate);
     font-size: 13px;
-    cursor: pointer;
+    text-decoration: none;
     transition: color var(--duration-fast) var(--ease-out);
 
     &:hover {

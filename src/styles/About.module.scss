@@ -22,7 +22,7 @@
   grid-template-columns: 1.3fr 1fr;
   gap: var(--space-9);
   align-items: start;
-  padding-bottom: var(--space-11);
+  padding-bottom: var(--space-9);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -54,7 +54,7 @@
 
 .breakBanner {
   position: relative;
-  margin-top: var(--space-11);
+  margin-top: var(--space-9);
   height: clamp(280px, 40vw, 460px);
   overflow: hidden;
 }
@@ -85,7 +85,7 @@
 }
 
 .partnersBlock {
-  padding-block: var(--space-11) var(--section-pad-y);
+  padding-block: var(--space-9) var(--section-pad-y);
 }
 
 .trustedBy {

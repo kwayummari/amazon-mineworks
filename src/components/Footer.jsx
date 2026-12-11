@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Container from "./ui/Container";
 import IsoBadge from "./ui/IsoBadge";
+import { socialLinks } from "../data/SocialLinks";
 import styles from "../styles/Footer.module.scss";
 
 const columns = [
@@ -59,10 +60,17 @@ const Footer = () => (
           operating across Tanzania since 2012.
         </p>
         <div className={styles.socials}>
-          <button type="button" aria-label="Facebook"><i className="bi bi-facebook" aria-hidden="true"></i></button>
-          <button type="button" aria-label="LinkedIn"><i className="bi bi-linkedin" aria-hidden="true"></i></button>
-          <button type="button" aria-label="Instagram"><i className="bi bi-instagram" aria-hidden="true"></i></button>
-          <button type="button" aria-label="Twitter"><i className="bi bi-twitter" aria-hidden="true"></i></button>
+          {socialLinks.map((social) => (
+            <a
+              key={social.label}
+              href={social.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Amazon Mineworks on ${social.label}`}
+            >
+              <i className={`bi ${social.icon}`} aria-hidden="true"></i>
+            </a>
+          ))}
         </div>
         <IsoBadge className={styles.isoBadge} />
       </div>

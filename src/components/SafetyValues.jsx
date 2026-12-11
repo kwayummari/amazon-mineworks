@@ -40,8 +40,8 @@ const SafetyValues = () => (
     <Reveal className={styles.banner} delay={80}>
       <img
         loading="lazy"
-        src="./images/WhatsApp Image 2024-08-29 at 16.22.46.jpeg"
-        alt="Amazon Mineworks field crew on site"
+        src="./images/safety-crew-drilling.jpeg"
+        alt="Amazon Mineworks crew in full PPE at a drilling rig on site"
         className={styles.bannerImage}
       />
       <div className={styles.bannerCaption}>

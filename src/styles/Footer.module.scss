@@ -97,7 +97,7 @@
   gap: var(--space-3);
   margin-top: var(--space-5);
 
-  button {
+  a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -107,7 +107,7 @@
     border: 1px solid var(--color-border);
     border-radius: var(--radius-sm);
     color: var(--color-ink);
-    cursor: pointer;
+    text-decoration: none;
     transition: background-color var(--duration-base) var(--ease-out),
       border-color var(--duration-base) var(--ease-out), color var(--duration-base) var(--ease-out),
       transform var(--duration-base) var(--ease-out);
@@ -167,6 +167,11 @@
     color: var(--color-accent);
     font-size: 13px;
     margin-top: 3px;
+  }
+
+  span {
+    color: var(--color-slate);
+    font-size: var(--text-small);
   }
 }
 
