@@ -4,8 +4,9 @@
   overflow: hidden;
   display: flex;
   align-items: flex-end;
-  min-height: clamp(560px, calc(100svh - 110px), 920px);
-  padding-block: clamp(4rem, 3rem + 4vw, 6.5rem) clamp(2.5rem, 2rem + 2vw, 4rem);
+  --nav-offset: 143px; /* utility bar + main bar */
+  min-height: clamp(640px, 100svh, 1040px);
+  padding-block: calc(var(--nav-offset) + clamp(3rem, 2rem + 3vw, 5rem)) clamp(2.5rem, 2rem + 2vw, 4rem);
   background: var(--color-ink-900);
   color: var(--color-white);
 }
@@ -30,7 +31,8 @@
   inset: 0;
   background:
     linear-gradient(90deg, rgba(0, 1, 46, 0.86) 0%, rgba(0, 1, 46, 0.62) 42%, rgba(0, 1, 46, 0.18) 75%, rgba(0, 1, 46, 0.1) 100%),
-    linear-gradient(0deg, rgba(0, 1, 46, 0.75) 0%, rgba(0, 1, 46, 0) 45%);
+    linear-gradient(0deg, rgba(0, 1, 46, 0.75) 0%, rgba(0, 1, 46, 0) 45%),
+    linear-gradient(180deg, rgba(0, 1, 46, 0.6) 0%, rgba(0, 1, 46, 0) 28%);
 }
 
 .inner {
@@ -194,14 +196,20 @@
   }
 }
 
+@media (max-width: 991px) {
+  .hero {
+    --nav-offset: 70px; /* utility bar hidden, compact main bar */
+  }
+}
+
 @media (max-width: 640px) {
   .hero {
-    min-height: calc(100svh - 90px);
+    min-height: 100svh;
   }
 
   .overlay {
     background:
-      linear-gradient(0deg, rgba(0, 1, 46, 0.9) 0%, rgba(0, 1, 46, 0.55) 55%, rgba(0, 1, 46, 0.3) 100%);
+      linear-gradient(0deg, rgba(0, 1, 46, 0.9) 0%, rgba(0, 1, 46, 0.55) 55%, rgba(0, 1, 46, 0.45) 100%);
   }
 }
 

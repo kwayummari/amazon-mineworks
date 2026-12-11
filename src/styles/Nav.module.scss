@@ -3,6 +3,58 @@
   top: 0;
   z-index: 1000;
   background: var(--color-white);
+  transition: background-color var(--duration-base) var(--ease-out);
+}
+
+/* Home page: the bar sits on top of the video hero instead of above it */
+.overHero {
+  position: fixed;
+  left: 0;
+  right: 0;
+}
+
+.transparent {
+  background: transparent;
+
+  .utilityBar {
+    background: transparent;
+    border-bottom-color: rgba(255, 255, 255, 0.16);
+  }
+
+  .utilityItem,
+  .utilitySocials button {
+    color: rgba(255, 255, 255, 0.82);
+
+    &:hover {
+      color: var(--color-white);
+    }
+  }
+
+  .utilityCta {
+    color: var(--color-white);
+  }
+
+  .navLink {
+    color: var(--color-white);
+
+    i {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    &:hover {
+      color: rgba(255, 255, 255, 0.75);
+    }
+  }
+
+  /* No white logo file exists, so render the colour logo in white */
+  .logoImage {
+    filter: brightness(0) invert(1);
+  }
+
+  .menuButton {
+    color: var(--color-white);
+    border-color: rgba(255, 255, 255, 0.45);
+  }
 }
 
 .utilityBar {
@@ -17,7 +69,8 @@
   overflow: hidden;
   max-height: 34px;
   transition: max-height var(--duration-base) var(--ease-out),
-    padding var(--duration-base) var(--ease-out), opacity var(--duration-base) var(--ease-out);
+    padding var(--duration-base) var(--ease-out), opacity var(--duration-base) var(--ease-out),
+    background-color var(--duration-base) var(--ease-out), border-color var(--duration-base) var(--ease-out);
 }
 
 .scrolled .utilityBar {
@@ -118,6 +171,7 @@
   width: 158px;
   max-width: 100%;
   object-fit: contain;
+  transition: filter var(--duration-base) var(--ease-out);
 }
 
 .links {

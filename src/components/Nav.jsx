@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { navItems } from "../data/NavigationData";
 import styles from "../styles/Nav.module.scss";
 
@@ -7,6 +7,11 @@ const Nav = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [openSubmenu, setOpenSubmenu] = useState(null);
   const [scrolled, setScrolled] = useState(false);
+  const { pathname } = useLocation();
+  // On the home page the bar floats over the video hero: see-through at the
+  // top, solid white once the page is scrolled (or a dropdown is open).
+  const overHero = pathname === "/";
+  const transparent = overHero && !scrolled && !openSubmenu;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 40);
@@ -65,7 +70,14 @@ const Nav = () => {
 
   return (
     <>
-      <header className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}>
+      <header
+        className={[
+          styles.nav,
+          scrolled ? styles.scrolled : "",
+          overHero ? styles.overHero : "",
+          transparent ? styles.transparent : "",
+        ].join(" ")}
+      >
         <div className={styles.utilityBar}>
           <div className={styles.utilityLeft}>
             <a href="tel:+255743250045" className={styles.utilityItem}>
