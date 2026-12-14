@@ -36,7 +36,7 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: 240px 240px;
-  grid-template-areas: "a a b b" "a a c d";
+  grid-template-areas: "a a b b" "a a c c";
   gap: var(--space-5);
 
   > *:nth-child(1) {
@@ -47,9 +47,6 @@
   }
   > *:nth-child(3) {
     grid-area: c;
-  }
-  > *:nth-child(4) {
-    grid-area: d;
   }
 }
 
@@ -178,12 +175,8 @@
 @media (max-width: 1100px) {
   .grid {
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: 300px repeat(2, 200px);
-    grid-template-areas: "a a" "b c" "d d";
-
-    > *:nth-child(4) {
-      grid-area: d;
-    }
+    grid-template-rows: 300px 220px;
+    grid-template-areas: "a a" "b c";
   }
 }
 
@@ -195,8 +188,8 @@
 
   .grid {
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(4, 260px);
-    grid-template-areas: "a" "b" "c" "d";
+    grid-template-rows: repeat(3, 260px);
+    grid-template-areas: "a" "b" "c";
   }
 
   .cardDescription {

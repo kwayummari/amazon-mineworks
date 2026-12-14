@@ -7,23 +7,11 @@ import styles from "../styles/Services.module.scss";
 
 const categories = [
   {
-    category: "Drilling Services",
-    description:
-      "From first-stage exploration to grade control and production drilling, delivered with precision equipment and experienced crews.",
-    services: [
-      { title: "Exploration Drilling", link: "/exploration-drilling", description: "Diamond and RC drilling for mineral resource assessment and geological mapping." },
-      { title: "Grade Control Drilling", link: "/grade-control-drilling", description: "Precise grade control drilling to optimize mining operations and resource utilization." },
-      { title: "Blast Hole Drilling", link: "/blast-hole-drilling", description: "Efficient blast hole drilling for mining operations with precision and safety." },
-      { title: "Underground Drilling", link: "/underground-drilling", description: "Specialized underground drilling services for deep mining operations." },
-      { title: "Geothermal Drilling", link: "/geothermal-drilling", description: "Geothermal drilling services for renewable energy projects and exploration." },
-      { title: "Water Boreholes Drilling", link: "/water-borehole-drilling", description: "Water borehole drilling for water supply and environmental projects." },
-    ],
-  },
-  {
     category: "Mining Services",
     description:
-      "Full-spectrum construction and earthmoving capability supporting active mine sites, from site prep to haul roads.",
+      "From exploration drilling to construction, earthworks, load and haul, building works and surveying, delivered on active mine sites.",
     services: [
+      { title: "Exploration Drilling", link: "/exploration-drilling", description: "Diamond and RC drilling for mineral resource assessment and geological mapping." },
       { title: "Construction Works", link: "/construction-works", description: "Complete construction services for mining infrastructure and facilities." },
       { title: "Mine Earthworks", link: "/mine-earthworks", description: "Comprehensive earthworks services for mining operations and site development." },
       { title: "Load and Haul", link: "/load-and-haul", description: "Efficient load and haul services for material transportation and logistics." },
@@ -51,7 +39,7 @@ const Services = () => (
         <SectionHeading
           eyebrow="What We Do"
           title="Integrated mining, drilling and construction services."
-          lede="Comprehensive mining and drilling services delivered with excellence, safety, and environmental responsibility."
+          lede="Comprehensive mining services delivered with excellence, safety, and environmental responsibility."
         />
       </Container>
     </section>

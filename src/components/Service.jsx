@@ -8,36 +8,28 @@ import styles from "./../styles/Service.module.scss";
 const capabilities = [
   {
     number: "01",
-    link: "/services",
-    title: "Fully Integrated Mining Services",
+    link: "/exploration-drilling",
+    title: "Exploration Drilling",
     description:
-      "From first-stage exploration drilling to delivery of ore to the mill, we work across every facet of a project.",
+      "Diamond and RC drilling for mineral resource assessment and geological mapping.",
     image: "./images/image1.jpeg",
     featured: true,
   },
   {
     number: "02",
-    link: "/construction-works",
-    title: "Road Construction",
+    link: "/mine-earthworks",
+    title: "Mine Earthworks",
     description:
-      "Planning, site preparation, earthwork, sub-base and base course construction, and pavement.",
-    image: "./images/image2.jpeg",
+      "Excavation, grading, haul roads and rehabilitation for mine sites.",
+    image: "./images/background.jpeg",
   },
   {
     number: "03",
-    link: "/building-works",
-    title: "Bridges Construction",
+    link: "/construction-works",
+    title: "Construction Works",
     description:
-      "Engineered from site inspection through foundation and piers to carry live and dead loads.",
-    image: "./images/image3.jpeg",
-  },
-  {
-    number: "04",
-    link: "/mine-earthworks",
-    title: "Railway Construction",
-    description:
-      "Track laying and ballasting supported by the latest technology and engineering know-how.",
-    image: "./images/image4.jpeg",
+      "Mining infrastructure and facilities, from site preparation to concrete and steel.",
+    image: "./images/carousel3.jpeg",
   },
 ];
 

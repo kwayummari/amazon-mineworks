@@ -140,13 +140,6 @@
   }
 }
 
-/* Governance */
-.governanceGrid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-9);
-}
-
 .blockTitle {
   font-size: var(--text-h4);
   font-weight: 600;
@@ -159,58 +152,6 @@
   color: var(--color-slate);
   line-height: 1.65;
   margin: 0 0 var(--space-5);
-}
-
-.membersGrid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-4);
-}
-
-.memberCard {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: var(--space-5);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  transition: border-color var(--duration-base) var(--ease-out);
-
-  &:hover {
-    border-color: var(--color-accent);
-  }
-
-  strong {
-    color: var(--color-ink);
-    font-family: var(--font-display);
-    font-size: var(--text-body-lg);
-    margin-top: var(--space-3);
-  }
-}
-
-.memberInitial {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: var(--radius-pill);
-  background: var(--color-bg-alt);
-  color: var(--color-accent);
-  font-family: var(--font-display);
-  font-size: var(--text-h4);
-  font-weight: 600;
-}
-
-.memberPosition {
-  font-size: var(--text-small);
-  font-weight: 600;
-  color: var(--color-accent);
-}
-
-.muted {
-  color: var(--color-muted) !important;
-  font-size: var(--text-micro) !important;
 }
 
 .checkList {
@@ -368,20 +309,10 @@
 }
 
 @media (max-width: 800px) {
-  .governanceGrid,
   .csrGrid,
   .cardGrid,
   .certGrid {
     grid-template-columns: 1fr;
   }
-
-  .membersGrid {
-    grid-template-columns: 1fr 1fr;
-  }
 }
 
-@media (max-width: 480px) {
-  .membersGrid {
-    grid-template-columns: 1fr;
-  }
-}

@@ -53,9 +53,7 @@ const About = () => {
         <Reveal className={styles.statement}>
           <Eyebrow>Who We Are</Eyebrow>
           <h2 className={styles.title}>
-            A fully integrated mining, drilling &amp; construction partner —
-            engineered for the standards international mining houses expect
-            from a contractor of record.
+            A fully integrated mining, drilling &amp; construction partner.
           </h2>
         </Reveal>
 
@@ -73,22 +71,6 @@ const About = () => {
             <StatRow stats={stats} className={styles.stats} />
           </Reveal>
         </div>
-      </Container>
-
-      <Reveal className={styles.breakBanner} delay={80}>
-        <img
-          loading="lazy"
-          src="./images/gallery1.jpeg"
-          alt="Amazon Mineworks crew and equipment on a Tanzanian mine site"
-          className={styles.breakImage}
-        />
-        <div className={styles.breakCaption}>
-          <i className="bi bi-geo-alt-fill" aria-hidden="true"></i>
-          Site operations — Geita Region, Tanzania
-        </div>
-      </Reveal>
-
-      <Container>
         <Reveal className={styles.partnersBlock} delay={80}>
           <p className={styles.trustedBy}>Trusted By</p>
           <div className={styles.marquee}>

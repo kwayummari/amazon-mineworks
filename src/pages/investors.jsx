@@ -18,15 +18,6 @@ const presentations = [
   { id: 3, title: "Sustainability Report 2023", date: "2024-04-15", type: "Sustainability", description: "Environmental, social, and governance initiatives and achievements." },
 ];
 
-const governance = {
-  members: [
-    { name: "John Smith", position: "Chairman", experience: "25 years in mining" },
-    { name: "Sarah Johnson", position: "CEO", experience: "20 years in operations" },
-    { name: "Michael Brown", position: "CFO", experience: "15 years in finance" },
-  ],
-  items: ["Independent Board of Directors", "Audit Committee", "Risk Management Committee", "Environmental & Social Committee"],
-};
-
 const csr = [
   { title: "Community Development", description: "Investing in local communities through education, healthcare, and infrastructure.", initiatives: ["School construction and renovation", "Healthcare facility support", "Local employment programs", "Skills development training"] },
   { title: "Environmental Stewardship", description: "Committed to sustainable mining practices and environmental protection.", initiatives: ["Rehabilitation programs", "Water conservation", "Biodiversity protection", "Carbon footprint reduction"] },
@@ -35,14 +26,12 @@ const csr = [
 const certifications = [
   { name: "ISO 9001:2015", description: "Quality Management System" },
   { name: "ISO 14001:2015", description: "Environmental Management" },
-  { name: "OHSAS 18001:2007", description: "Occupational Health & Safety" },
   { name: "ISO 45001:2018", description: "Occupational Health & Safety" },
 ];
 
 const tabs = [
   { key: "announcements", label: "Announcements", icon: "bi-megaphone" },
   { key: "presentations", label: "Presentations", icon: "bi-file-earmark-slides" },
-  { key: "governance", label: "Governance", icon: "bi-building" },
   { key: "csr", label: "CSR", icon: "bi-heart" },
   { key: "certifications", label: "Certifications", icon: "bi-award" },
 ];
@@ -61,8 +50,8 @@ const Investors = () => {
         <Container>
           <SectionHeading
             eyebrow="Investor Relations"
-            title="Financial performance, governance, and sustainability."
-            lede="Stay informed about our financial performance, corporate governance, and commitment to sustainable mining practices."
+            title="Financial performance and sustainability."
+            lede="Stay informed about our financial performance and commitment to sustainable mining practices."
           />
         </Container>
       </section>
@@ -116,35 +105,6 @@ const Investors = () => {
                     </button>
                   </div>
                 ))}
-              </div>
-            )}
-
-            {activeTab === "governance" && (
-              <div className={styles.governanceGrid}>
-                <div>
-                  <h3 className={styles.blockTitle}>Board of Directors</h3>
-                  <div className={styles.membersGrid}>
-                    {governance.members.map((member) => (
-                      <div className={styles.memberCard} key={member.name}>
-                        <span className={styles.memberInitial}>{member.name.charAt(0)}</span>
-                        <strong>{member.name}</strong>
-                        <span className={styles.memberPosition}>{member.position}</span>
-                        <span className={styles.muted}>{member.experience}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div>
-                  <h3 className={styles.blockTitle}>Governance Framework</h3>
-                  <ul className={styles.checkList}>
-                    {governance.items.map((item) => (
-                      <li key={item}>
-                        <i className="bi bi-check-circle-fill" aria-hidden="true"></i>
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
               </div>
             )}
 

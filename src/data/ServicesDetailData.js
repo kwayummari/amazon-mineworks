@@ -1,8 +1,8 @@
 // Content for the unified ServiceDetail template — one entry per service route.
 export const servicesDetailData = {
   "exploration-drilling": {
-    category: "Drilling Services",
-    kicker: "Drilling Services",
+    category: "Mining Services",
+    kicker: "Mining Services",
     intro:
       "Explore advanced techniques and cutting-edge technology in exploration drilling. At Amazon Mineworks, we are committed to delivering efficient and sustainable drilling solutions tailored to the unique needs of the minerals industry — with precision and reliability, even in the most challenging environments.",
     resourceLabel: "Drilling Best Practices",
@@ -30,107 +30,6 @@ export const servicesDetailData = {
       { title: "RC Drilling", description: "Reverse circulation drilling for rapid, cost-effective sample collection across large target areas." },
       { title: "Geological Logging", description: "On-site geological logging to characterize rock type, structure and mineralization." },
       { title: "Core Sampling", description: "Rigorous core sampling protocols supporting accurate resource estimation." },
-    ],
-  },
-  "grade-control-drilling": {
-    category: "Drilling Services",
-    kicker: "Drilling Services",
-    intro:
-      "Precise grade control drilling to optimize mining operations and resource utilization. We help clients maximize resource recovery through accurate ore boundary definition and reliable sampling for better decision-making.",
-    resourceLabel: "Drilling Best Practices",
-    story: [
-      {
-        heading: "Precision in Grade Control",
-        image: "./images/WhatsApp Image 2024-08-29 at 16.22.55.jpeg",
-        paragraphs: [
-          "At Amazon Mineworks, we specialize in grade control drilling to help our clients maximize resource recovery and optimize mining operations. Our advanced techniques ensure precise ore boundary definition and accurate sampling for better decision-making.",
-          "By combining expertise, technology, and innovation, we deliver reliable data that supports efficient extraction, reduces waste, and enhances the profitability of your mining projects.",
-        ],
-      },
-      {
-        heading: "Optimizing Resource Recovery",
-        image: "./images/WhatsApp Image 2024-08-29 at 16.44.57 (2).jpeg",
-        reverse: true,
-        paragraphs: [
-          "Our grade control drilling services are tailored to meet the unique challenges of each site. We provide accurate, real-time data that helps streamline operations and improve ore recovery rates.",
-          "Collaboration is at the heart of what we do. We work closely with our clients to implement customized solutions that align with their operational goals, ensuring both efficiency and sustainability.",
-        ],
-      },
-    ],
-    features: [
-      { title: "Blast Hole Drilling", description: "Grade-control blast hole drilling delivering the sample density mine planning requires." },
-      { title: "Sampling Programs", description: "Structured sampling programs designed around each orebody's grade variability." },
-      { title: "Grade Modeling", description: "Data feeding directly into grade models used for short-interval mine planning." },
-      { title: "Quality Control", description: "QA/QC protocols at every stage, from sample collection to assay submission." },
-    ],
-  },
-  "blast-hole-drilling": {
-    category: "Drilling Services",
-    kicker: "Drilling Services",
-    intro:
-      "Precision blast hole drilling services for efficient and safe mining operations, with state-of-the-art equipment and experienced professionals.",
-    features: [
-      {
-        title: "Large Diameter Drilling",
-        description: "High-capacity drilling for large-scale mining operations with diameters up to 12 inches.",
-        details: ["Up to 12-inch diameter", "High penetration rates", "Precise hole placement", "Cost-effective operations"],
-      },
-      {
-        title: "Blast Pattern Design",
-        description: "Expert blast pattern design to optimize fragmentation and minimize environmental impact.",
-        details: ["3D modeling", "Vibration control", "Optimal fragmentation", "Safety protocols"],
-      },
-      {
-        title: "Safety Protocols",
-        description: "Comprehensive safety measures ensuring zero-harm operations in all drilling activities.",
-        details: ["Risk assessment", "Safety training", "Emergency procedures", "Compliance monitoring"],
-      },
-      {
-        title: "Production Optimization",
-        description: "Advanced techniques to maximize drilling efficiency and minimize downtime.",
-        details: ["Real-time monitoring", "Predictive maintenance", "Performance analytics", "Continuous improvement"],
-      },
-    ],
-    equipment: [
-      { name: "Atlas Copco ROC L8", type: "Rotary Drill Rig", specs: [{ label: "Capacity", value: "8-inch diameter" }, { label: "Max Depth", value: "Up to 50 meters" }] },
-      { name: "Sandvik D45KS", type: "Down-the-Hole Drill", specs: [{ label: "Capacity", value: "6-inch diameter" }, { label: "Max Depth", value: "Up to 30 meters" }] },
-      { name: "Caterpillar MD6640", type: "Rotary Drill Rig", specs: [{ label: "Capacity", value: "12-inch diameter" }, { label: "Max Depth", value: "Up to 60 meters" }] },
-    ],
-  },
-  "underground-drilling": {
-    category: "Drilling Services",
-    kicker: "Drilling Services",
-    intro:
-      "Specialized underground drilling services for deep mining operations, with advanced safety systems and environmental controls.",
-    features: [
-      { title: "Underground Access", description: "Safe and efficient access to underground mining areas with specialized equipment and protocols." },
-      { title: "Specialized Equipment", description: "Purpose-built drilling rigs designed for confined underground spaces and challenging conditions." },
-      { title: "Safety Systems", description: "Comprehensive safety protocols including ventilation, gas monitoring, and emergency procedures." },
-      { title: "Environmental Control", description: "Advanced environmental monitoring and control systems to ensure safe working conditions." },
-    ],
-  },
-  "geothermal-drilling": {
-    category: "Drilling Services",
-    kicker: "Drilling Services",
-    intro:
-      "Geothermal drilling services for renewable energy projects and exploration, with high-temperature capabilities and environmental monitoring.",
-    features: [
-      { title: "High-Temperature Drilling", description: "Specialized drilling for high-temperature geothermal reservoirs with advanced cooling systems." },
-      { title: "Geothermal Assessment", description: "Comprehensive geothermal resource assessment and feasibility studies for energy projects." },
-      { title: "Environmental Monitoring", description: "Continuous environmental monitoring to ensure sustainable geothermal operations." },
-      { title: "Energy Efficiency", description: "Optimized drilling processes for maximum energy efficiency and minimal environmental impact." },
-    ],
-  },
-  "water-borehole-drilling": {
-    category: "Drilling Services",
-    kicker: "Drilling Services",
-    intro:
-      "Water borehole drilling for water supply and environmental projects, with comprehensive water quality testing and maintenance services.",
-    features: [
-      { title: "Water Source Identification", description: "Advanced hydrogeological surveys to identify optimal water sources and drilling locations." },
-      { title: "Borehole Construction", description: "Professional borehole construction with proper casing and sealing for long-term reliability." },
-      { title: "Water Quality Testing", description: "Comprehensive water quality analysis to ensure safe and potable water supply." },
-      { title: "Maintenance Services", description: "Ongoing maintenance and rehabilitation services to ensure optimal borehole performance." },
     ],
   },
   "construction-works": {

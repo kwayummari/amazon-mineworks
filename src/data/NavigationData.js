@@ -14,19 +14,9 @@ export const navItems = [
     link: "/services",
     megaColumns: [
       {
-        heading: "Drilling Services",
-        items: [
-          { title: "Exploration Drilling", link: "/exploration-drilling" },
-          { title: "Grade Control Drilling", link: "/grade-control-drilling" },
-          { title: "Blast Hole Drilling", link: "/blast-hole-drilling" },
-          { title: "Underground Drilling", link: "/underground-drilling" },
-          { title: "Geothermal Drilling", link: "/geothermal-drilling" },
-          { title: "Water Boreholes Drilling", link: "/water-borehole-drilling" },
-        ],
-      },
-      {
         heading: "Mining Services",
         items: [
+          { title: "Exploration Drilling", link: "/exploration-drilling" },
           { title: "Construction Works", link: "/construction-works" },
           { title: "Mine Earthworks", link: "/mine-earthworks" },
           { title: "Load and Haul", link: "/load-and-haul" },
@@ -56,7 +46,6 @@ export const navItems = [
     submenu: [
       { title: "Announcements", link: "/announcements" },
       { title: "Presentations", link: "/investors?tab=presentations" },
-      { title: "Corporate Governance", link: "/investors?tab=governance" },
       { title: "CSR", link: "/investors?tab=csr" },
       { title: "Certifications", link: "/investors?tab=certifications" },
     ],

@@ -4,12 +4,15 @@
 }
 
 .statement {
-  max-width: 920px;
+  container-type: inline-size;
   margin-bottom: var(--space-9);
 }
 
+// One line at every width: the font scales with the container (cqi),
+// capped at the normal h1 size.
 .title {
-  font-size: var(--text-h1);
+  font-size: min(var(--text-h1), 5cqi);
+  white-space: nowrap;
   font-weight: 600;
   color: var(--color-ink);
   line-height: 1.12;
@@ -49,38 +52,6 @@
     border-left: none;
     padding-top: var(--space-6);
     border-top: 1px solid var(--color-border);
-  }
-}
-
-.breakBanner {
-  position: relative;
-  margin-top: var(--space-9);
-  height: clamp(280px, 40vw, 460px);
-  overflow: hidden;
-}
-
-.breakImage {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.breakCaption {
-  position: absolute;
-  left: clamp(1.25rem, 0.5rem + 3vw, 3rem);
-  bottom: var(--space-6);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--color-ink);
-  color: var(--color-white);
-  font-size: var(--text-small);
-  font-weight: 500;
-  padding: 10px 18px;
-  border-left: 3px solid var(--color-accent);
-
-  i {
-    color: var(--color-brass);
   }
 }
 
@@ -137,12 +108,5 @@
 
   &:hover {
     transform: scale(1.05);
-  }
-}
-
-@media (max-width: 640px) {
-  .breakCaption {
-    font-size: var(--text-micro);
-    padding: 8px 14px;
   }
 }

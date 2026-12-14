@@ -8,11 +8,18 @@
 }
 
 .introText {
-  max-width: 680px;
+  container-type: inline-size;
+
+  > *:not(.title) {
+    max-width: 680px;
+  }
 }
 
 .title {
-  font-size: var(--text-h1);
+  // One line at every width: the font scales with the container (cqi),
+  // capped at the normal h1 size.
+  font-size: min(var(--text-h1), 6cqi);
+  white-space: nowrap;
   font-weight: 600;
   color: var(--color-ink);
   line-height: 1.12;
