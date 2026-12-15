@@ -53,7 +53,7 @@
   --space-12: 8rem;
 
   /* Section rhythm */
-  --section-pad-y: clamp(3rem, 2rem + 3vw, 5rem);
+  --section-pad-y: clamp(2rem, 1.25rem + 2vw, 3.25rem);
   --section-pad-x: clamp(1.25rem, 0.5rem + 3vw, 4rem);
 
   /* Layout */

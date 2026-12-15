@@ -3,7 +3,7 @@
 }
 
 .introSection {
-  padding-block: var(--space-9);
+  padding-block: var(--space-7);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -19,7 +19,7 @@
   display: flex;
   align-items: baseline;
   gap: var(--space-6);
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-5);
 }
 
 .categoryTitle {
@@ -41,7 +41,7 @@
 .serviceGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-6);
+  gap: var(--space-5);
 }
 
 .serviceCell {
@@ -56,7 +56,7 @@
   background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: var(--space-7);
+  padding: var(--space-4) var(--space-5);
   text-decoration: none;
   transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out),
     border-color var(--duration-base) var(--ease-out);
@@ -111,8 +111,8 @@
   align-items: center;
   justify-content: center;
   width: 38px;
-  height: 38px;
-  margin-top: var(--space-5);
+  height: 34px;
+  margin-top: var(--space-3);
   border-radius: 50%;
   border: 1px solid var(--color-border);
   color: var(--color-ink);

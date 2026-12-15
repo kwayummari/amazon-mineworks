@@ -14,7 +14,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-6);
-  padding-block: var(--space-9);
+  padding-block: var(--space-7);
 }
 
 .ctaKicker {
@@ -73,7 +73,7 @@
   display: grid;
   grid-template-columns: 1.6fr repeat(4, 1fr);
   gap: var(--space-8);
-  padding-block: var(--space-10) var(--space-8);
+  padding-block: var(--space-8) var(--space-8);
 }
 
 .brandCol {

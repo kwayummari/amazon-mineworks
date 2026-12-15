@@ -3,14 +3,14 @@
 }
 
 .opening {
-  padding-block: var(--space-9) var(--space-10);
+  padding-block: var(--space-7) var(--space-8);
   border-bottom: 1px solid var(--color-border);
 }
 
 .openingGrid {
   display: grid;
   grid-template-columns: 1fr 0.8fr;
-  gap: var(--space-9);
+  gap: var(--space-7);
   align-items: center;
 }
 
@@ -227,7 +227,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: stretch;
-  min-height: 560px;
+  min-height: 420px;
   padding-block: 0;
   background: var(--color-ink);
 }
@@ -258,7 +258,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(2.5rem, 4vw, 5rem);
+  padding: clamp(2rem, 3vw, 3.5rem);
   color: var(--color-on-dark-muted);
 
   .chapterNum {
@@ -322,7 +322,7 @@
   width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  min-height: 480px;
+  min-height: 360px;
   margin-top: var(--space-8);
 }
 
@@ -389,7 +389,7 @@
 .peopleGrid {
   display: grid;
   grid-template-columns: 1fr 0.6fr;
-  gap: var(--space-9);
+  gap: var(--space-7);
   align-items: center;
 }
 
@@ -417,7 +417,7 @@
 .marqueeTrack {
   display: flex;
   align-items: center;
-  gap: var(--space-9);
+  gap: var(--space-7);
   width: max-content;
   animation: scroll 30s linear infinite;
 }

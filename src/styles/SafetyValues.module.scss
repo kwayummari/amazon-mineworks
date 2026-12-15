@@ -4,7 +4,7 @@
 }
 
 .intro {
-  margin-bottom: var(--space-9);
+  margin-bottom: var(--space-7);
 }
 
 .introText {
@@ -99,7 +99,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   column-gap: var(--space-6);
-  margin-top: var(--space-9);
+  margin-top: var(--space-7);
   padding-bottom: var(--section-pad-y);
 
   li {
